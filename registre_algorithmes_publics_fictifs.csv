@@ -1,0 +1,5 @@
+id_algorithme,nom,organisme,finalite,donnees_utilisees,niveau_automatisation,explication_fournie,procedure_recours,risque_potentiel
+ALG-001,Score logement solidaire,Service municipal du logement,Prioriser les demandes d aide au logement,"revenu, quartier, composition familiale, urgence",Semi-automatise,Partielle,Oui,Eleve
+ALG-002,Orientation bourses etudiantes,Ministere de l education,Classer les demandes de bourses,"revenu, age, statut etudiant, situation familiale",Semi-automatise,Non,Oui,Moyen
+ALG-003,Priorite garderie inclusive,Service enfance,Prioriser l acces en garderie,"revenu, adresse, handicap, horaires de travail",Semi-automatise,Partielle,Oui,Eleve
+ALG-004,Aide alimentaire urgence,Reseau communautaire,Orienter vers ressources alimentaires,"revenu, age, quartier, situation familiale",Aide a la decision,Oui,Oui,Moyen

@@ -1,0 +1,31 @@
+id,service_public,age,revenu_annuel,quartier,genre,statut_migratoire,handicap,score_algorithme,decision_humaine,decision_algorithme,recours_depose,resultat_recours
+1,Aide au logement,24,18000,Centre,Femme,Citoyen,Non,0.72,Accepte,Accepte,Non,
+2,Aide au logement,53,22000,Est,Homme,Resident permanent,Oui,0.61,Accepte,Refuse,Oui,Accepte apres revision
+3,Aide au logement,37,15000,Nord,Femme,Demandeur asile,Non,0.42,Accepte,Refuse,Oui,Accepte apres revision
+4,Bourse etudiante,19,12000,Ouest,Non-binaire,Citoyen,Non,0.81,Accepte,Accepte,Non,
+5,Bourse etudiante,28,26000,Centre,Femme,Resident permanent,Non,0.55,Accepte,Refuse,Oui,Refus maintenu
+6,Priorite garderie,34,31000,Est,Femme,Citoyen,Oui,0.66,Accepte,Accepte,Non,
+7,Priorite garderie,41,29000,Nord,Homme,Resident temporaire,Non,0.48,Accepte,Refuse,Oui,Accepte apres revision
+8,Aide alimentaire,67,17000,Est,Femme,Citoyen,Oui,0.77,Accepte,Accepte,Non,
+9,Aide alimentaire,45,19000,Nord,Homme,Demandeur asile,Non,0.39,Accepte,Refuse,Oui,Accepte apres revision
+10,Aide au logement,31,40000,Ouest,Femme,Citoyen,Non,0.35,Refuse,Refuse,Non,
+11,Bourse etudiante,22,9000,Nord,Femme,Demandeur asile,Non,0.46,Accepte,Refuse,Oui,Accepte apres revision
+12,Priorite garderie,29,21000,Centre,Non-binaire,Citoyen,Non,0.69,Accepte,Accepte,Non,
+13,Aide alimentaire,58,25000,Ouest,Homme,Resident permanent,Oui,0.64,Accepte,Accepte,Non,
+14,Aide au logement,44,23000,Est,Femme,Resident temporaire,Non,0.50,Accepte,Refuse,Oui,Accepte apres revision
+15,Bourse etudiante,20,14000,Centre,Homme,Citoyen,Non,0.74,Accepte,Accepte,Non,
+16,Priorite garderie,36,27000,Nord,Femme,Demandeur asile,Oui,0.43,Accepte,Refuse,Oui,Accepte apres revision
+17,Aide alimentaire,72,16000,Nord,Non-binaire,Citoyen,Oui,0.70,Accepte,Accepte,Non,
+18,Aide au logement,50,33000,Ouest,Homme,Citoyen,Non,0.45,Refuse,Refuse,Non,
+19,Bourse etudiante,25,18000,Est,Femme,Resident permanent,Non,0.60,Accepte,Refuse,Oui,Refus maintenu
+20,Priorite garderie,39,24000,Centre,Homme,Citoyen,Non,0.62,Accepte,Accepte,Non,
+21,Aide alimentaire,33,13000,Est,Femme,Demandeur asile,Non,0.41,Accepte,Refuse,Oui,Accepte apres revision
+22,Aide au logement,62,21000,Nord,Femme,Citoyen,Oui,0.68,Accepte,Accepte,Non,
+23,Bourse etudiante,18,11000,Ouest,Non-binaire,Resident temporaire,Non,0.51,Accepte,Refuse,Oui,Accepte apres revision
+24,Priorite garderie,27,19000,Est,Femme,Resident permanent,Oui,0.59,Accepte,Refuse,Oui,Accepte apres revision
+25,Aide alimentaire,49,37000,Centre,Homme,Citoyen,Non,0.33,Refuse,Refuse,Non,
+26,Aide au logement,35,16000,Est,Non-binaire,Demandeur asile,Non,0.40,Accepte,Refuse,Oui,Accepte apres revision
+27,Bourse etudiante,21,15000,Nord,Femme,Citoyen,Oui,0.73,Accepte,Accepte,Non,
+28,Priorite garderie,43,28000,Ouest,Homme,Resident permanent,Non,0.57,Accepte,Refuse,Oui,Refus maintenu
+29,Aide alimentaire,61,20000,Est,Femme,Resident temporaire,Oui,0.52,Accepte,Refuse,Oui,Accepte apres revision
+30,Aide au logement,40,24000,Centre,Homme,Citoyen,Non,0.65,Accepte,Accepte,Non,
